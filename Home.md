@@ -1,4 +1,4 @@
-кт1 
+*  кт1 
 1)SELECT 
   first_name,
   last_name
@@ -54,7 +54,7 @@ FROM
     Suppliers
 WHERE  LENGTH(ContactName) > 5;
 
-КТ2
+* КТ2
 SELECT 
   t1.name, 
   SUM(t2.price) AS total_spent_flight
@@ -100,7 +100,7 @@ JOIN fly_mapping t2 ON t1.id = t2.flying_id
 GROUP BY t1.point_from, t1.point_to
 ORDER BY total_flight_count ;
 
-КТ4
+* КТ4
 
 CREATE TABLE IF NOT EXISTS LOG (
     id INTEGER PRIMARY KEY AUTOINCREMENT,
@@ -174,7 +174,7 @@ ORDER BY
 
 
 
-КТ5
+* КТ5
 CREATE TABLE ST.FATT1_SALARY_HIST AS
 WITH RankedHistgroup AS (
 SELECT
